@@ -1,0 +1,8 @@
+{
+    "name":"PHP API",
+    "dockerComposeFile":"../docker-compose.yml",
+    "service":"app",
+    "workspaceFolder": "/workspaces/backend-php",
+    "forwardPorts": [8000]
+    //configuracion del proyecto
+}
